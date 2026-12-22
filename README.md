@@ -115,3 +115,7 @@ image interpretation and changing a register in place are outside this profile.
 $env:PYTHONPATH = 'src'
 python -B -m unittest discover -s tests -v
 ```
+
+## Agent Skill
+
+See [check-scan-sequence](skills/check-scan-sequence/SKILL.md) for the released CLI, input checks, approval and recovery steps.
